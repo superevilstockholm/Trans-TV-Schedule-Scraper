@@ -15,8 +15,8 @@ pip install -r requirements.txt
 Clone this repository:
 
 ```bash
-git clone https://github.com/<your-username>/trans-tv-schedule-scraper.git
-cd trans-tv-schedule-scraper
+git clone https://github.com/superevilstockholm/Trans-TV-Schedule-Scraper
+cd Trans-TV-Schedule-Scraper
 ```
 
 ---
